@@ -55,9 +55,7 @@ Hanumanta Balavanta - Bhowli - Tumu Lakshmi Narasimha Dasu - Dr. M Balamuralikri
 6. Varaku Juchinadi Chalada 🔹ఈ వరకు జూచినది చాలదా🔸 Shankarabharanam🔹Tyagaraja🔹Dr. M Balamuralikrishna
 https://www.youtube.com/watch?v=x6bAziqKq-c
 
-7. ReetiGaula, RitiGaula
-SANGEETA SIKSHANA*PART13* - JO JO JO RAMA -RITIGOULA RAGAM COMPOSER TYAGARAJU BY DR.GIRIJA
-https://www.youtube.com/watch?v=6HG2HuOxdAQ
+
 
 8. Sri Ragam.
 

@@ -155,3 +155,21 @@ https://www.youtube.com/watch?v=FKNUaR0Y6xY
 Na Pali Srirama || Ragam : Shankarabharanam || Tyagaraja Swami || నా పాలి శ్రీరామా
 Adi Talam
 https://www.youtube.com/watch?v=6sStKwrqT58
+
+
+https://www.youtube.com/watch?v=UMpM2RCqQLQ
+Bhakthi Bichamiyyave / Shankarabharanam / Rupakam / Thyagaraja / Vidya Kalyanaraman
+Pallavi
+Bhakthi biccamiyyave bhavukamagu sathvika
+
+Anupallavi
+Mukthi kakhila shakthiki trimurthula kathimelmi rama
+
+Charanam
+Prana muleni vaniki bangaru paga chuthi 
+Ani vajra bhushana muramandu bettu rithi 
+Janalaku puranagama shastra veda japa prasanga 
+trana galgi yemi bhaktha tyagarajanutha rama
+
+
+

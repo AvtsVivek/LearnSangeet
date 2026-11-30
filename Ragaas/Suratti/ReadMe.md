@@ -37,3 +37,12 @@ kanna talli jAnaki tOnu ika nannu brOva rayamuga rArA
 
 https://www.youtube.com/watch?v=MGt4dq7TBZ8
 Raama neeve gathi ani nirathamu by Bombay Jayashri in raagam Surati |
+
+
+Sringarinchukoni vedaliri. Thyagaraja Swami - Surutti - Balamurali Krishna
+https://www.youtube.com/watch?v=pxHl65kzOaY
+
+
+Sri Ramachandranukku Jayamangalam
+https://www.youtube.com/watch?v=9sk9oI5aYuU
+
