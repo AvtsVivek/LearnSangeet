@@ -23,4 +23,7 @@ https://www.youtube.com/watch?v=1r_PF92zq-w
 
 
 
+Thyagaraja Kriti- O Rama O Rama- Arabhi- Adi- Srirangam Gopalaratnam
+https://www.youtube.com/watch?v=9TmMdJRnC-c
+https://www.karnatik.com/c2682.shtml
 

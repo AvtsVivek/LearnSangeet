@@ -173,3 +173,15 @@ trana galgi yemi bhaktha tyagarajanutha rama
 
 
 
+
+
+Muthuswami Dikshitar's "Dakshinamurte"🔸Shankarabharanam🔹M Balamuralikrishna🔸Annavarapu🔸MLN Raju🔹1986
+https://www.youtube.com/watch?v=bCL6P1hhvho
+
+
+https://www.youtube.com/watch?v=6sStKwrqT58
+Na Pali Srirama || Ragam : Shankarabharanam || Tyagaraja Swami || నా పాలి శ్రీరామా
+
+Naapaali Srirama - Abhishek Raghuram
+https://www.youtube.com/watch?v=6j5Z2-7pWF4
+

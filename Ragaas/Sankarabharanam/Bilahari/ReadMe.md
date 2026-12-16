@@ -37,3 +37,8 @@ Paridanamichite (AIR- 1989) - MangalamPalli Bala Murali Krishna
 Krithi : Paridanamichite ( Class / Lesson ) : Ragam - Bilahari
 https://www.youtube.com/watch?v=ITzbyrdvuJo
 
+
+
+https://www.youtube.com/watch?v=ExC7lsNIyvQ
+Dr Sreedev Rajagopalan vocal narasimhajaya bilahari Swathi Thirunal
+
