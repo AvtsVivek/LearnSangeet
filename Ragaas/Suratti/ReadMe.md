@@ -47,6 +47,9 @@ https://www.youtube.com/watch?v=9sk9oI5aYuU
 Ramachandra Ni Daya - Raga Surutti
 https://www.youtube.com/watch?v=Ua3NpQxaLWg
 
+Ramachandra Ni Daya - Suruti - Tyagaraja - Dr.Ranjani Vasuki
+https://www.youtube.com/watch?v=sWqBh4mlSJg
+
 
 https://www.youtube.com/watch?v=LRg0l2lUcPs
 Lesson: Shive Pahi Sri Chamundeshwai - Suruti

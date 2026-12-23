@@ -1,4 +1,8 @@
 
+
+Gati and Nada
+https://www.youtube.com/shorts/cSqCiXXCb2U
+
 Electronic Tabala, ISKCON Mrudangam, Dholak 
 Krishna Chand Das
 https://www.youtube.com/@Krishnachanddas/featured
@@ -69,3 +73,5 @@ With Patri Satish Kumar
 Play Adi, Rupaka, Misra Chaapu and Kanda Chaapu talas on the mridangam with clear articulation and controlled speed, and build your own moras and korvais.
 
 
+NJN Lessons: The difference between Aksharam and Matra
+https://www.youtube.com/shorts/TRFVeI7jXOw

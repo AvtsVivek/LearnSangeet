@@ -3,6 +3,10 @@
 https://www.youtube.com/watch?v=y2TH_fjLE1k
 
 
+https://www.youtube.com/watch?v=dHSYO7u6WPs
+Thyagaraja Kriti- Rama Ramana Ra Ra- Shankarabharanam -Adi
+
+
 https://www.youtube.com/watch?v=HhC-Kl7-J3U
 Learn Simple songs series | Song 2| Gata Moha Srithapala with notation- Shankarabharanam-Tyagaraja
 
@@ -179,9 +183,5 @@ Muthuswami Dikshitar's "Dakshinamurte"🔸Shankarabharanam🔹M Balamuralikrishn
 https://www.youtube.com/watch?v=bCL6P1hhvho
 
 
-https://www.youtube.com/watch?v=6sStKwrqT58
-Na Pali Srirama || Ragam : Shankarabharanam || Tyagaraja Swami || నా పాలి శ్రీరామా
 
-Naapaali Srirama - Abhishek Raghuram
-https://www.youtube.com/watch?v=6j5Z2-7pWF4
 

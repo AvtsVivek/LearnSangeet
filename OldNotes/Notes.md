@@ -309,7 +309,7 @@ Sarali Swaram
 Mayamalavagowla | saraliswaram part-1 | violin fingar exercise | carnatic violin lesson in Telugu
 https://www.youtube.com/watch?v=UxIOJaHPfz8
 
-Sarali Varisaigal 1 to 4 (singalong practice)
+Sarali Varisaigal 1 to 4 (singalong practice). Music Mitra, Bindu Nair
 https://www.youtube.com/watch?v=lCM8Cz4jxsA
 
 ఒకటి నుంచి పధ్నాలుగు సరళీ స్వరాలు (1-14 saraliswaras 3speeds )#carnaticmusicbasics
@@ -328,8 +328,6 @@ https://www.youtube.com/watch?v=tS_QAB2MXRg
 How to practice Mayamalavagowla with Gamaka's | session - 2 | Tutorial | Raga Mentor
 
 
-Mayamalavagowla ragam | saraliswaras in 3 speeds | carnatic music lesson for beginners in Telugu, Sangeetha Nilayam, Sangeeta Nilayam
-https://www.youtube.com/watch?v=Izk9Ahmj4F0
 
 Dhatu swaram-1 | 3 speeds in mayamalavagowla | singing tips | carnatic music lessons in Telugu
 https://www.youtube.com/watch?v=y9uzxwqANNI
